@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp">
+
+        <!-- TOP HEADER -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="✦ QuoteVibe"
+            android:textColor="#2563EB"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="35dp" />
+
+        <!-- HEADING -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="A Moment of\nInspiration."
+            android:textColor="#172554"
+            android:textSize="35sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif"
+            android:gravity="center"
+            android:lineSpacingExtra="5dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Take a moment. Find your motivation."
+            android:textColor="#64748B"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="35dp" />
+
+        <!-- QUOTE CARD -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#EFF6FF"
+            android:padding="28dp"
+            android:elevation="5dp"
+            android:gravity="center">
+
+            <!-- CARD TITLE -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="✦  YOUR DAILY INSPIRATION"
+                android:textColor="#2563EB"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.08"
+                android:gravity="center"
+                android:layout_marginBottom="30dp" />
+
+            <!-- QUOTATION SYMBOL -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="❝"
+                android:textColor="#2563EB"
+                android:textSize="48sp"
+                android:textStyle="bold"
+                android:gravity="center" />
+
+            <!-- QUOTE -->
+
+            <TextView
+                android:id="@+id/txtQuote"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Your quote will appear here."
+                android:textColor="#172554"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:fontFamily="serif"
+                android:gravity="center"
+                android:lineSpacingExtra="8dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginBottom="28dp" />
+
+            <!-- DIVIDER -->
+
+            <View
+                android:layout_width="55dp"
+                android:layout_height="3dp"
+                android:background="#2563EB"
+                android:layout_marginBottom="22dp" />
+
+            <!-- AUTHOR -->
+
+            <TextView
+                android:id="@+id/txtAuthor"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="— Author"
+                android:textColor="#2563EB"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:gravity="center" />
+
+            <!-- FOOTER MESSAGE -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Let these words inspire your journey."
+                android:textColor="#64748B"
+                android:textSize="13sp"
+                android:fontFamily="serif"
+                android:textStyle="italic"
+                android:gravity="center"
+                android:layout_marginTop="28dp" />
+
+        </LinearLayout>
+
+        <!-- NEW QUOTE BUTTON -->
+
+        <Button
+            android:id="@+id/btnNewQuote"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="✦  NEXT QUOTE"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:backgroundTint="#2563EB"
+            android:layout_marginTop="35dp" />
+
+        <!-- BACK BUTTON -->
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="←  BACK TO HOME"
+            android:textColor="#2563EB"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:backgroundTint="#EAF2FF"
+            android:layout_marginTop="12dp" />
+
+        <!-- BOTTOM MESSAGE -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ONE QUOTE. ONE NEW PERSPECTIVE."
+            android:textColor="#94A3B8"
+            android:textSize="11sp"
+            android:letterSpacing="0.10"
+            android:gravity="center"
+            android:layout_marginTop="30dp" />
+
+    </LinearLayout>
+
+</ScrollView>
